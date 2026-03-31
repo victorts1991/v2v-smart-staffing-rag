@@ -1,0 +1,8 @@
+
+Altere o setup env para adicionar os valores:
+
+
+SUPABASE_URL=https://yjekgluvsjdyheamyfua.supabase.co
+SUPABASE_KEY=sb_secret_GLeZQKfgi2NzevHLfjmM3w_qzFo7REm
+SUPABASE_JWK_PUBLIC_KEY='{"x": "tXx_3g31DBKrutkuHWlY9scaRmpq_XmMGuauPESYSug", "y": "YiFUZS-Kchi_l33tE-IGf-gMYO4vYeR-quzXj_FVWWg", "alg": "ES256", "crv": "P-256", "ext": true, "kid": "cda23407-9db8-44c4-bc40-ac87a5670d1f", "kty": "EC", "key_ops": ["verify"]}'
+
