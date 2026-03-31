@@ -49,6 +49,7 @@ async def get_tenant_id(res: HTTPAuthorizationCredentials = Security(security)):
             
         return tenant_id
     except Exception as e:
+        print(f"DEBUG AUTH: Erro detectado -> {type(e).__name__}: {str(e)}")
         raise HTTPException(status_code=401, detail=f"Acesso Negado: Token Inválido ou Expirado")
 
 @app.get("/health")
