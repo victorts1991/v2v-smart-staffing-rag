@@ -183,9 +183,11 @@ jobs:
           echo "GEO_FUNCTION_KEY='$FUNC_KEY'" >> azure.env
 
           # --- NOVAS VARIÁVEIS DO SUPABASE (Vêm dos Secrets do GitHub) ---
-          echo "SUPABASE_JWK_PUBLIC_KEY='${{ secrets.SUPABASE_JWK_PUBLIC_KEY }}'" >> azure.env
-          echo "SUPABASE_URL='${{ secrets.SUPABASE_URL }}'" >> azure.env
-          echo "SUPABASE_KEY='${{ secrets.SUPABASE_KEY }}'" >> azure.env
+          cat <<EOF >> azure.env
+          SUPABASE_JWK_PUBLIC_KEY='${{ secrets.SUPABASE_JWK_PUBLIC_KEY }}'
+          SUPABASE_URL='${{ secrets.SUPABASE_URL }}'
+          SUPABASE_KEY='${{ secrets.SUPABASE_KEY }}'
+          EOF
           
           # Output para o GitHub Actions
           echo "acrserver=$ACR_SERVER" >> $GITHUB_OUTPUT
