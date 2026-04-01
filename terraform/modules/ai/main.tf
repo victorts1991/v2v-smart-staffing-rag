@@ -59,7 +59,7 @@ resource "azurerm_search_service" "search" {
   name                = "srch-smart-staffing-${random_id.suffix.hex}"
   resource_group_name = var.resource_group_name
   location            = var.location
-  sku                 = "standard" # Essencial para Hybrid Search e Geolocation
+  sku                 = "basic" # Essencial para Hybrid Search e Geolocation
 
   # Habilita o ranking semântico (L2 Re-ranking) que você citou no Roadmap
   semantic_search_sku = "free"

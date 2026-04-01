@@ -436,6 +436,10 @@ backend "azurerm" {
 }
 ```
 
+### 2.5 Altere a env no Render para o manager-access microsserviço:
+
+Pegue o Json do Azure Credentials e atualize o valor da váriavel de ambiente no Render
+
 #### 3. Secrets do GitHub (O Coração do Pipeline)
 Vá em **Settings > Secrets and variables > Actions** e configure:
 

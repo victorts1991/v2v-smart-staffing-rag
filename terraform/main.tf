@@ -17,7 +17,7 @@ terraform {
 
   backend "azurerm" {
     resource_group_name  = "rg-terraform-state"
-    storage_account_name = "ststaffingragtf691e55"
+    storage_account_name = "ststaffingragtfe8336f"
     container_name       = "tfstate"
     key                  = "smart-staffing.terraform.tfstate"
     }
